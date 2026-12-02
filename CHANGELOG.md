@@ -1,3 +1,20 @@
+## [20.1.2](https://github.com/Protelis/Protelis/compare/20.1.1...20.1.2) (2026-12-02)
+
+### Dependency updates
+
+* **core-deps:** update plugin kotlin-jvm to v2.5.0 ([#2472](https://github.com/Protelis/Protelis/issues/2472)) ([4c33cbe](https://github.com/Protelis/Protelis/commit/4c33cbe8bc53e72719ed91f7b9f41e8e6a918fc1))
+* **deps:** update gradle to v9.9.3 ([#2468](https://github.com/Protelis/Protelis/issues/2468)) ([bf7ddf3](https://github.com/Protelis/Protelis/commit/bf7ddf37a54a37d6df37791d67a3c53c038d6c96))
+* **deps:** update plugin java-qa to v1.200.0 ([#2441](https://github.com/Protelis/Protelis/issues/2441)) ([b6f04c1](https://github.com/Protelis/Protelis/commit/b6f04c113bc59001d5e59f84bc5fc54fe7ed7f94))
+* **deps:** update plugin publishoncentral to v9.3.4 ([#2471](https://github.com/Protelis/Protelis/issues/2471)) ([51ff6a7](https://github.com/Protelis/Protelis/commit/51ff6a7dfe4800560b57f6d3cdc568251478d590))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#2469](https://github.com/Protelis/Protelis/issues/2469)) ([5031bac](https://github.com/Protelis/Protelis/commit/5031bacfe079ab6c06f620e548b1cf64d93c7591))
+
+### General maintenance
+
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([7f2e5bb](https://github.com/Protelis/Protelis/commit/7f2e5bb002598aee60f04c933a84767f6ac3e3fa))
+
 ## [20.1.1](https://github.com/Protelis/Protelis/compare/20.1.0...20.1.1) (2026-11-23)
 
 ### Dependency updates
