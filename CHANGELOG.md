@@ -1,3 +1,10 @@
+## [20.2.0](https://github.com/Protelis/Protelis/compare/20.1.2...20.2.0) (2026-12-05)
+
+### Dependency updates
+
+* **api-deps:** update dependency org.protelis:protelis.parser to v12.10.0 ([#2474](https://github.com/Protelis/Protelis/issues/2474)) ([0c5f84e](https://github.com/Protelis/Protelis/commit/0c5f84e7bbfa7c9203b14b44d424fd26ee1b491f))
+* **deps:** update node.js to 26.14 ([#2473](https://github.com/Protelis/Protelis/issues/2473)) ([ea0dece](https://github.com/Protelis/Protelis/commit/ea0dece4583e9693ae577713fab57c6efa9f566e))
+
 ## [20.1.2](https://github.com/Protelis/Protelis/compare/20.1.1...20.1.2) (2026-12-02)
 
 ### Dependency updates
